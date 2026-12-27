@@ -1,0 +1,5 @@
+<!-- Add these keys inside the top-level <dict> in ios/Runner/Info.plist -->
+<key>NSMicrophoneUsageDescription</key>
+<string>HASSAN AI uses the microphone when you tap the voice button.</string>
+<key>NSSpeechRecognitionUsageDescription</key>
+<string>HASSAN AI converts your spoken commands into text.</string>
